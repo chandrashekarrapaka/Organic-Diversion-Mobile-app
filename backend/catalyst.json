@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "targets": [
+      "od_fleet_api"
+    ],
+    "ignore": [
+      "**/node_modules/**",
+      "**/test/**"
+    ],
+    "source": "functions"
+  }
+}

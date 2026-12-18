@@ -1,0 +1,35 @@
+# Environment & Catalyst local state
+.env
+.env.*
+backend/.catalystrc
+
+# Node.js / Backend dependencies
+node_modules/
+**/node_modules/
+
+# Flutter / Dart build & cache
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+**/build/
+
+# Android / Gradle / Keystores
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/captures/
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+*.p12
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

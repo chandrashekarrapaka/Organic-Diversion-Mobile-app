@@ -1,0 +1,13 @@
+{
+  "name": "od-fleet-api",
+  "version": "1.0.0",
+  "description": "Organic Diversion Driver & Fleet Operations Catalyst Advanced I/O Backend",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "zcatalyst-sdk-node": "^3.4.0"
+  }
+}
